@@ -1,0 +1,23 @@
+# File Reducer - Requirements
+
+## Core Dependencies
+Pillow>=8.0.0               # Image processing
+opencv-python>=4.5.0       # Video and advanced image processing
+numpy>=1.19.0              # Numerical operations
+scikit-image>=0.17.0       # Image processing algorithms
+
+## Optional Dependencies (for enhanced functionality)
+# Uncomment as needed:
+# imageio>=2.9.0            # Additional image format support
+# imageio-ffmpeg>=0.4.0     # Video codec support
+# tqdm>=4.50.0              # Progress bars
+
+## Development Dependencies
+# Uncomment for development:
+# jupyter>=1.0.0            # Jupyter Notebook
+# jupyterlab>=2.0.0         # JupyterLab
+# pylint>=2.6.0             # Code linting
+# black>=20.8b1             # Code formatting
+
+# Installation:
+# pip install -r requirements.txt

@@ -1,0 +1,47 @@
+# Auto detect text files and normalize line endings
+* text=auto
+
+# Jupyter Notebook files
+*.ipynb diff=jupyter
+*.ipynb merge=union
+*.ipynb text
+
+# Images
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.heic binary
+*.HEIC binary
+
+# Python files
+*.py text eol=lf
+*.pyw text eol=lf
+*.pyx text eol=lf
+*.pyi text eol=lf
+*.pyd binary
+*.pyc binary
+*.pyo binary
+*.so binary
+
+# Bash files
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Windows files
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.exe binary
+*.com binary
+*.dll binary
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+
+# Git files
+.gitignore text eol=lf
+.gitattributes text eol=lf
