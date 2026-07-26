@@ -1,4 +1,4 @@
-# File Reducer
+# Image-Size-Reducer
 
 A powerful tool for batch reducing and optimizing image and video file sizes while maintaining quality. Built with Python and Jupyter Notebooks for ease of use and transparency.
 
@@ -43,7 +43,7 @@ A powerful tool for batch reducing and optimizing image and video file sizes whi
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd "File reducer"
+cd "Image-Size-Reducer"
 ```
 
 2. Create a virtual environment (recommended):

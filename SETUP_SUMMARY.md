@@ -61,7 +61,7 @@
 ## 📊 Repository Structure
 
 ```
-File reducer/
+Image-Size-Reducer/
 ├── .git/
 ├── .github/                              # GitHub configuration
 │   ├── ISSUE_TEMPLATE/
@@ -76,8 +76,8 @@ File reducer/
 ├── CONTRIBUTING.md                       # Contribution guidelines
 ├── CHANGELOG.md                          # Version history
 ├── requirements.txt                      # Dependencies
-├── Image Size reducer-2025(with Vid support).ipynb  # Main notebook
-├── Organize Files by Created Date.ipynb
+├── compress_media.ipynb                           # Main notebook for compression
+├── organize_by_date.ipynb                         # Utility notebook for file organization
 ├── Images/
 │   └── README.md
 ├── Output/
@@ -130,4 +130,4 @@ File reducer/
 
 ---
 
-**Your File Reducer repository is now ready for professional use! 🎉**
+**Your Image-Size-Reducer repository is now ready for professional use! 🎉**

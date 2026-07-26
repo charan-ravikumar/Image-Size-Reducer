@@ -1,4 +1,4 @@
-# File Reducer - Requirements
+# Image-Size-Reducer - Requirements
 
 ## Core Dependencies
 Pillow>=8.0.0               # Image processing
